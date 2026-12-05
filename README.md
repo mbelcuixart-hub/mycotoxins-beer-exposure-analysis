@@ -94,25 +94,25 @@ None of the modeled exposure scenarios individually exceeded the reference group
 
 ### 1. Exploratory Data Analysis
 
-![Consumption Distribution](figures/04_daily_consumption_distribution.webp)
+![Consumption Distribution](/04_daily_consumption_distribution.webp)
 
 Estimated daily beer consumption showed a positively skewed distribution, with a mean of 252.27 mL/day and a median of 200 mL/day.
 
 ### 2. Inferential Statistical Analysis
 
-![Dunn Post Hoc Test](figures/06_dunn_posthoc_heatmap.png)
+![Dunn Post Hoc Test](/06_dunn_posthoc_heatmap.png)
 
 Dunn's post hoc test identified two statistically significant pairwise comparisons after Holm correction.
 
 ### 3. Mycotoxin Concentration Analysis
 
-![DON Concentrations](figures/08_DON_concentrations.png)
+![DON Concentrations](/08_DON_concentrations.png)
 
 DON was detected in 63.64% of the analyzed beer samples, with concentrations ranging from 1.6 to 6.4 µg/L.
 
 ### 4. Dietary Exposure Modeling
 
-![Dietary Exposure Heatmap](figures/09_DON_exposure_heatmap.png)
+![Dietary Exposure Heatmap](/09_DON_exposure_heatmap.png)
 
 A deterministic model evaluated 24 dietary exposure scenarios. The highest modeled exposure corresponded to 17.92% of the group TDI.
 
