@@ -90,6 +90,33 @@ Statistically significant differences in estimated beer consumption were identif
 DON was detected in seven of the eleven analyzed beer samples.
 
 None of the modeled exposure scenarios individually exceeded the reference group tolerable daily intake. However, the analysis does not account for total dietary exposure or modified forms of DON.
+## Scientific Data Visualizations
+
+### 1. Exploratory Data Analysis
+
+![Consumption Distribution](figures/04_daily_consumption_distribution.webp)
+
+Estimated daily beer consumption showed a positively skewed distribution, with a mean of 252.27 mL/day and a median of 200 mL/day.
+
+### 2. Inferential Statistical Analysis
+
+![Dunn Post Hoc Test](figures/06_dunn_posthoc_heatmap.png)
+
+Dunn's post hoc test identified two statistically significant pairwise comparisons after Holm correction.
+
+### 3. Mycotoxin Concentration Analysis
+
+![DON Concentrations](figures/08_DON_concentrations.png)
+
+DON was detected in 63.64% of the analyzed beer samples, with concentrations ranging from 1.6 to 6.4 µg/L.
+
+### 4. Dietary Exposure Modeling
+
+![Dietary Exposure Heatmap](figures/09_DON_exposure_heatmap.png)
+
+A deterministic model evaluated 24 dietary exposure scenarios. The highest modeled exposure corresponded to 17.92% of the group TDI.
+
+These estimates represent beer-related DON exposure only and should not be interpreted as evidence of overall dietary safety.
 
 ## Dietary Exposure Assessment
 
